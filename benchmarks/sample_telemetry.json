@@ -1,0 +1,16 @@
+{
+  "hardware": "AMD Instinct MI300 (192 GB HBM)",
+  "engine": "vLLM V1 (v0.26.0)",
+  "model": "Qwen/Qwen3-4B-Instruct-2507",
+  "dtype": "bfloat16",
+  "checkpoint_size_gib": 7.49,
+  "model_load_seconds": 5.21,
+  "torch_compile_seconds": 12.54,
+  "engine_init_total_seconds": 37.06,
+  "kv_cache_memory_gib": 167.15,
+  "kv_cache_tokens": 1217136,
+  "max_concurrency_262k_ctx": 4.64,
+  "notes": [
+    "ROCM_ATTN backend selected; fallback to Triton for chunked prefill paged decode."
+  ]
+}
